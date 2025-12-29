@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demuoux'e-shop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Demuoux'e-shop</h1>
+        <nav>
+            <a href="#products">Products</a>
+            <a href="#cart">Cart (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="products">
+            <h2>Featured Flowers</h2>
+            <!-- Filters -->
+            <div class="filters">
+                <input type="text" id="search" placeholder="Search products...">
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="bouquets">Bouquets</option>
+                    <option value="plants">Plants</option>
+                    <option value="arrangements">Arrangements</option>
+                </select>
+            </div>
+            <div class="product-grid" id="product-grid">
+                <!-- Product 1: Bouquet (anciennement Tulip Bouquet, maintenant devient le premier) -->
+                <div class="product-card" data-category="bouquets" data-name="Tulip Bouquet">
+                    <img src="tulips.png" alt="Tulip Bouquet in Yellow">
+                    <h3>Tulip Bouquet</h3>
+                    <p class="description">Bright tulips for spring vibes.</p>
+                    <label>Color: <select class="color-select" data-default="Yellow">
+                        <option value="Yellow">Yellow</option>
+                        <option value="Purple">Purple</option>
+                        <option value="White">White</option>
+                    </select></label>
+                    <label>Size: <select class="size-select" data-default="Medium">
+                        <option value="Small">Small</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Large">Large</option>
+                    </select></label>
+                    <p class="stock">Stock: <span class="stock-count" data-stock="8">8</span> available</p>
+                    <p class="price">$25</p>
+                    <button class="add-to-cart" data-id="2" data-name="Tulip Bouquet" data-price="25" data-discount="false">Add to Cart</button>
+                </div>
+
+                <!-- Product 2: Plant (Sale) -->
+                <div class="product-card" data-category="plants" data-name="Potted Orchid">
+                    <img src="Potted_Orchid.png" alt="Potted Orchid in Purple">
+                    <h3>Potted Orchid</h3>
+                    <p class="description">Elegant orchid plant for home decor.</p>
+                    <label>Color: <select class="color-select" data-default="Purple">
+                        <option value="Purple">Purple</option>
+                        <option value="White">White</option>
+                        <option value="Pink">Pink</option>
+                    </select></label>
+                    <label>Size: <select class="size-select" data-default="Medium">
+                        <option value="Small">Small</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Large">Large</option>
+                    </select></label>
+                    <p class="stock">Stock: <span class="stock-count" data-stock="12">12</span> available</p>
+                    <p class="price"><span class="original-price">$49</span> <span class="sale-price">$39</span> <span class="sale-badge">Sale!</span></p>
+                    <button class="add-to-cart" data-id="3" data-name="Potted Orchid" data-price="39" data-original-price="49" data-discount="true">Add to Cart</button>
+                </div>
+
+                <!-- Product 3: Plant -->
+                <div class="product-card" data-category="plants" data-name="Snake Plant">
+                    <img src="snake_plant.png" alt="Snake Plant in Green">
+                    <h3>Snake Plant</h3>
+                    <p class="description">Low-maintenance indoor plant.</p>
+                    <label>Color: <select class="color-select" data-default="Green">
+                        <option value="Green">Green</option>
+                        <option value="Variegated">Variegated</option>
+                    </select></label>
+                    <label>Size: <select class="size-select" data-default="Medium">
+                        <option value="Small">Small</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Large">Large</option>
+                    </select></label>
+                    <p class="stock">Stock: <span class="stock-count" data-stock="15">15</span> available</p>
+                    <p class="price">$35</p>
+                    <button class="add-to-cart" data-id="4" data-name="Snake Plant" data-price="35" data-discount="false">Add to Cart</button>
+                </div>
+
+                <!-- Product 4: Arrangement -->
+                <div class="product-card" data-category="arrangements" data-name="Mixed Flower Arrangement">
+                    <img src="mixed.png" alt="Mixed Flower Arrangement">
+                    <h3>Mixed Flower Arrangement</h3>
+                    <p class="description">Colorful mix for any occasion.</p>
+                    <label>Color: <select class="color-select" data-default="Mixed">
+                        <option value="Mixed">Mixed</option>
+                        <option value="Pastel">Pastel</option>
+                        <option value="Bright">Bright</option>
+                    </select></label>
+                    <label>Size: <select class="size-select" data-default="Medium">
+                        <option value="Small">Small</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Large">Large</option>
+                    </select></label>
+                    <p class="stock">Stock: <span class="stock-count" data-stock="6">6</span> available</p>
+                    <p class="price">$45</p>
+                    <button class="add-to-cart" data-id="5" data-name="Mixed Flower Arrangement" data-price="45" data-discount="false">Add to Cart</button>
+                </div>
+
+                <!-- Product 5: Plant -->
+                <div class="product-card" data-category="plants" data-name="Peace Lily">
+                    <img src="lily_peace.png" alt="Peace Lily in White">
+                    <h3>Peace Lily</h3>
+                    <p class="description">Air-purifying plant with white blooms.</p>
+                    <label>Color: <select class="color-select" data-default="White">
+                        <option value="White">White</option>
+                        <option value="Green">Green</option>
+                    </select></label>
+                    <label>Size: <select class="size-select" data-default="Medium">
+                        <option value="Small">Small</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Large">Large</option>
+                    </select></label>
+                    <p class="stock">Stock: <span class="stock-count" data-stock="11">11</span> available</p>
+                    <p class="price">$32</p>
+                    <button class="add-to-cart" data-id="7" data-name="Peace Lily" data-price="32" data-discount="false">Add to Cart</button>
+                </div>
+
+                <!-- Product 6: Arrangement -->
+                <div class="product-card" data-category="arrangements" data-name="Sunflower Arrangement">
+                    <img src="sunFlower.png" alt="Sunflower Arrangement in Yellow">
+                    <h3>Sunflower Arrangement</h3>
+                    <p class="description">Cheerful sunflowers for positivity.</p>
+                    <label>Color: <select class="color-select" data-default="Yellow">
+                        <option value="Yellow">Yellow</option>
+                        <option value="Orange">Orange</option>
+                    </select></label>
+                    <label>Size: <select class="size-select" data-default="Medium">
+                        <option value="Small">Small</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Large">Large</option>
+                    </select></label>
+                    <p class="stock">Stock: <span class="stock-count" data-stock="7">7</span> available</p>
+                    <p class="price">$38</p>
+                    <button class="add-to-cart" data-id="8" data-name="Sunflower Arrangement" data-price="38" data-discount="false">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="cart">
+            <h2>Shopping Cart - Place Your Flower Purchases Here</h2>
+            <div id="cart-items"></div>
+            <p>Total: $<span id="cart-total">0</span></p>
+            <button id="checkout-btn">Proceed to Checkout</button>
+            <!-- Checkout Form (hidden initially) -->
+            <form id="checkout-form" style="display: none;">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Shipping Address" required></textarea>
+                <button type="submit">Confirm Purchase</button>
+                <button type="button" id="cancel-checkout">Cancel</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
